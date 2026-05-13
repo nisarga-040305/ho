@@ -1,0 +1,36 @@
+CREATE DATABASE hospital_management;
+
+USE hospital_management;
+
+CREATE TABLE patients (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    age INT,
+    gender VARCHAR(10),
+    phone VARCHAR(15),
+    email VARCHAR(100),
+    password VARCHAR(100)
+);
+
+CREATE TABLE doctors (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    name VARCHAR(100),
+    specialization VARCHAR(100),
+    phone VARCHAR(15),
+    email VARCHAR(100)
+);
+
+CREATE TABLE appointments (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    patient_name VARCHAR(100),
+    doctor_name VARCHAR(100),
+    appointment_date DATE,
+    status VARCHAR(50)
+);
+
+CREATE TABLE reports (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    patient_name VARCHAR(100),
+    report_name VARCHAR(100),
+    report_details TEXT
+);
